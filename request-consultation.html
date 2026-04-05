@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Request Consultation | SecondOpinion ID — Free Infectious Disease Review</title>
+    <meta
+      name="description"
+      content="Submit your infectious disease second opinion request from anywhere. International phone format, secure uploads, privacy consent, and response timelines in your time zone."
+    />
+    <meta property="og:title" content="Request Consultation | SecondOpinion ID" />
+    <meta property="og:description" content="Patient intake for free or in-depth infectious disease consultations — worldwide." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">SecondOpinion <span>ID</span></a>
+        <div class="header-trailing">
+          <div
+            class="header-currency header-currency--bar"
+            title="How example prices appear on this site. Your written quote and invoice state the actual billing currency."
+          >
+            <label class="header-currency-label" for="header-ccy-bar">
+              <span class="header-currency-title">Prices in</span>
+              <select
+                id="header-ccy-bar"
+                class="js-currency-select currency-select-header"
+                autocomplete="off"
+                aria-label="Display currency for prices on this website"
+              >
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="AED">AED</option>
+                <option value="SGD">SGD</option>
+              </select>
+            </label>
+          </div>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <div class="nav-backdrop" aria-hidden="true"></div>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="infectious-diseases.html">Infectious Diseases</a></li>
+            <li><a href="about-physician.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a class="btn btn-primary" href="request-consultation.html" aria-current="page">Request free screening</a>
+          </div>
+          <div
+            class="header-currency header-currency--desktop"
+            title="How example prices appear on this site. Your written quote and invoice state the actual billing currency."
+          >
+            <label class="header-currency-label" for="header-ccy-desktop">
+              <span class="header-currency-title">Prices in</span>
+              <select
+                id="header-ccy-desktop"
+                class="js-currency-select currency-select-header"
+                autocomplete="off"
+                aria-label="Display currency for prices on this website"
+              >
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="AED">AED</option>
+                <option value="SGD">SGD</option>
+              </select>
+            </label>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Request a Consultation</h1>
+          <p>
+            Tell us about your infectious disease concern. We serve patients internationally with remote scheduling — no need to travel for your first expert conversation.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container layout-split">
+          <div>
+            <div id="form-success" class="form-success card" tabindex="-1" role="status" aria-live="polite">
+              <div class="check-anim" aria-hidden="true"></div>
+              <h2>Request received</h2>
+              <p>
+                Thank you, <span id="success-name">there</span>. We've received your request and will usually reach out within <strong>7–10 business days</strong> (Mon–Sat, your time zone) to arrange your complimentary screening call.
+              </p>
+              <p style="margin-bottom: 0">
+                If you asked for the in-depth paid pathway, we will confirm scope, fee, and the <strong>72-hour</strong> written turnaround — only after you approve the quote will we request payment.
+              </p>
+            </div>
+
+            <form id="consultation-form" class="card reveal" novalidate>
+              <h2 class="visually-hidden">Patient intake</h2>
+
+              <div class="form-group">
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name" data-error-field="err-name" />
+                <p class="field-error" id="err-name" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" data-error-field="err-email" />
+                <p class="field-error" id="err-email" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="mobile">Phone (with country code)</label>
+                <input type="tel" id="mobile" name="mobile" autocomplete="tel" placeholder="+1 415 555 0100" data-error-field="err-mobile" />
+                <p class="form-hint">Include your country code (+). Typically 8–15 digits total (spaces optional).</p>
+                <p class="field-error" id="err-mobile" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="countrySelect">Country or territory of residence</label>
+                <select id="countrySelect" name="countryIso" autocomplete="off" data-error-field="err-country" disabled>
+                  <option value="">Loading countries…</option>
+                </select>
+                <p class="form-hint" id="location-load-note">
+                  Reference data loads automatically (ISO-style countries and subdivisions). Requires an internet connection the first time.
+                </p>
+                <p class="field-error" id="err-country" role="alert"></p>
+              </div>
+
+              <div class="form-group" id="subdivision-group" hidden>
+                <label for="subdivisionSelect" id="subdivision-label">State, province, or region</label>
+                <select id="subdivisionSelect" name="subdivisionIso" data-error-field="err-subdivision">
+                  <option value="">Select…</option>
+                </select>
+                <p class="field-error" id="err-subdivision" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="city">City or locality</label>
+                <input type="text" id="city" name="city" list="city-datalist" autocomplete="address-level2" data-error-field="err-city" />
+                <datalist id="city-datalist"></datalist>
+                <p class="form-hint" id="city-hint"></p>
+                <p class="field-error" id="err-city" role="alert"></p>
+              </div>
+
+              <div id="geo-pricing-panel" class="geo-pricing-panel" hidden>
+                <h3 class="geo-pricing-heading">Indicative rates for paid consultation time</h3>
+                <p class="form-hint">
+                  Based on your <strong>country of residence</strong> below. These figures apply to <strong>billable physician time</strong> (e.g. extended live review) in the paid pathway. The
+                  <strong>written expert opinion</strong> is quoted as its own package. Use <strong>Prices in</strong> in the header for an approximate preview in another currency.
+                </p>
+                <div id="geo-pricing-body" class="geo-pricing-body"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="ageRange">Age range</label>
+                <select id="ageRange" name="ageRange" data-error-field="err-age">
+                  <option value="">Select</option>
+                  <option value="Under 18">Under 18</option>
+                  <option value="18–30">18–30</option>
+                  <option value="31–45">31–45</option>
+                  <option value="46–60">46–60</option>
+                  <option value="61–75">61–75</option>
+                  <option value="76+">76+</option>
+                </select>
+                <p class="field-error" id="err-age" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="concern">Primary concern / suspected diagnosis</label>
+                <textarea id="concern" name="concern" rows="4" maxlength="500" data-error-field="err-concern"></textarea>
+                <p class="form-hint"><span id="concern-count">0 / 500</span></p>
+                <p class="field-error" id="err-concern" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="duration">How long have you had symptoms or this diagnosis?</label>
+                <select id="duration" name="duration" data-error-field="err-duration">
+                  <option value="">Select</option>
+                  <option value="Less than 1 week">Less than 1 week</option>
+                  <option value="1–2 weeks">1–2 weeks</option>
+                  <option value="2–4 weeks">2–4 weeks</option>
+                  <option value="1–3 months">1–3 months</option>
+                  <option value="3–6 months">3–6 months</option>
+                  <option value="More than 6 months">More than 6 months</option>
+                </select>
+                <p class="field-error" id="err-duration" role="alert"></p>
+              </div>
+
+              <fieldset class="form-group" style="border: 0; margin: 0; padding: 0">
+                <legend style="font-weight: 600; margin-bottom: 0.35rem; color: var(--primary)">Have you received a diagnosis?</legend>
+                <div class="radio-group">
+                  <label class="radio-row"><input type="radio" name="diagnosis" value="Yes" /> Yes</label>
+                  <label class="radio-row"><input type="radio" name="diagnosis" value="No" /> No</label>
+                  <label class="radio-row"><input type="radio" name="diagnosis" value="Unsure" /> Unsure</label>
+                </div>
+                <p class="field-error" id="err-diagnosis" role="alert"></p>
+              </fieldset>
+
+              <fieldset class="form-group" style="border: 0; margin: 0; padding: 0">
+                <legend style="font-weight: 600; margin-bottom: 0.35rem; color: var(--primary)">Where have you sought care so far?</legend>
+                <div class="radio-group">
+                  <label class="radio-row"><input type="radio" name="hospital" value="Public or government facility" /> Public or government facility</label>
+                  <label class="radio-row"><input type="radio" name="hospital" value="Private hospital or clinic" /> Private hospital or clinic</label>
+                  <label class="radio-row"><input type="radio" name="hospital" value="Both public and private" /> Both public and private</label>
+                  <label class="radio-row"><input type="radio" name="hospital" value="Local clinic only" /> Local clinic only</label>
+                </div>
+                <p class="field-error" id="err-hospital" role="alert"></p>
+              </fieldset>
+
+              <fieldset class="form-group" style="border: 0; margin: 0; padding: 0">
+                <legend class="tooltip-wrap" style="font-weight: 600; margin-bottom: 0.35rem; color: var(--primary); display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap">
+                  <span>Type of review</span>
+                  <span style="position: relative">
+                    <button type="button" class="tooltip-btn" aria-label="About consultation types" tabindex="0">?</button>
+                    <span class="tooltip-pop" role="tooltip">
+                      Free tier: screening call and orientation — no formal written expert report. Paid tier: full written opinion, deep file review, and 72-hour written delivery once confirmed.
+                    </span>
+                  </span>
+                </legend>
+                <div class="radio-group">
+                  <label class="radio-row">
+                    <input type="radio" name="reviewType" value="Free initial consultation" /> Complimentary case review — screening call only (no charge, no full written report)
+                  </label>
+                  <label class="radio-row">
+                    <input type="radio" name="reviewType" value="In-depth paid consultation" />
+                    In-depth paid consultation — full written expert opinion, quote after file review (use <strong>Prices in</strong> at the top of the page to preview another currency symbol on this site)
+                  </label>
+                </div>
+                <p class="field-error" id="err-review" role="alert"></p>
+              </fieldset>
+
+              <details class="form-currency-details">
+                <summary>Currency for on-page price symbols (optional)</summary>
+                <p class="form-hint">Does not change your real invoice — only how example symbols appear here; stays in sync with <strong>Prices in</strong> in the header and footer.</p>
+                <select class="js-currency-select currency-select-mini" autocomplete="off" title="Display currency for symbols on this website">
+                  <option value="INR">INR</option>
+                  <option value="USD">USD</option>
+                  <option value="EUR">EUR</option>
+                  <option value="GBP">GBP</option>
+                  <option value="AED">AED</option>
+                  <option value="SGD">SGD</option>
+                </select>
+              </details>
+
+              <div class="form-group">
+                <label id="upload-label">Upload reports (optional, encouraged)</label>
+                <p class="form-hint">PDF, JPG, or PNG · up to 20 MB per file — discharge summaries, lab reports, prescriptions.</p>
+                <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-labelledby="upload-label">
+                  <p style="margin: 0"><strong>Drag &amp; drop files here</strong> or click to browse</p>
+                  <input type="file" id="fileUpload" multiple accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" aria-describedby="upload-label" />
+                </div>
+                <ul class="file-list" id="fileList" aria-live="polite"></ul>
+                <p class="field-error" id="err-files" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="hear">How did you hear about us?</label>
+                <select id="hear" name="hear">
+                  <option value="">Select (optional)</option>
+                  <option value="Doctor referral">Doctor / hospital staff</option>
+                  <option value="Search engine">Search engine</option>
+                  <option value="Social media">Social media</option>
+                  <option value="Friend or family">Friend or family</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="notes">Additional notes (optional)</label>
+                <textarea id="notes" name="notes" rows="3"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="consent" name="consent" />
+                  <span
+                    >I consent to my data being processed as described in the <a href="privacy-policy.html">Privacy Policy</a> and as required by applicable law in your region and ours.</span
+                  >
+                </label>
+                <p class="field-error" id="err-consent" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="terms" name="terms" />
+                  <span>I have read and accept the <a href="terms.html">Terms of Use</a>.</span>
+                </label>
+                <p class="field-error" id="err-terms" role="alert"></p>
+              </div>
+
+              <button type="submit" class="btn btn-navy">
+                <span class="btn-text">Submit request</span>
+                <span class="btn-loader" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+
+          <aside class="trust-panel reveal" aria-label="What to expect">
+            <h3>What to expect</h3>
+            <div class="trust-item">
+              <div>
+                <strong>Response windows</strong><br />
+                Free screening: we usually offer a call slot within <strong>7–10 business days</strong>. Paid in-depth: <strong>72-hour</strong> written turnaround once your scope and fee are confirmed.
+              </div>
+            </div>
+            <div class="trust-item">
+              <div>
+                <strong>Privacy</strong> — we process health information under our Privacy Policy and applicable regulations in your region and ours.
+              </div>
+            </div>
+            <div class="trust-item">
+              <div>
+                <strong>Infectious disease only</strong> — we do not advise on cardiology, oncology, orthopaedics, or unrelated specialties.
+              </div>
+            </div>
+            <div class="trust-item">
+              <div>
+                <strong>Regional pricing</strong> — after you choose your country above, we show indicative consultation-time rates for your area (separate from the written report quote).
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">SecondOpinion <span>ID</span></a>
+          <p><strong>Infectious disease second opinions — secure telehealth, worldwide.</strong></p>
+          <p>Remote care across time zones; <strong>Prices in</strong> in the header or footer previews another currency symbol. See our Policy and Data Protection Notice.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="infectious-diseases.html">Infectious Diseases</a></li>
+            <li><a href="about-physician.html">About the Physician</a></li>
+            <li><a href="request-consultation.html">Request Consultation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Conditions</h4>
+          <ul>
+            <li><a href="infectious-diseases.html#bacterial">Tuberculosis</a></li>
+            <li><a href="infectious-diseases.html#viral">Dengue</a></li>
+            <li><a href="infectious-diseases.html#bacterial">Typhoid</a></li>
+            <li><a href="infectious-diseases.html#parasitic">Malaria</a></li>
+            <li><a href="infectious-diseases.html#viral">Hepatitis B &amp; C</a></li>
+            <li><a href="infectious-diseases.html#viral">HIV</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p style="font-size: 0.92rem; margin: 0 0 0.5rem">Global · Remote</p>
+          <p style="font-size: 0.92rem; margin: 0 0 0.5rem"><a href="tel:+15550100">+1 555 0100</a> <span style="opacity: 0.85">(placeholder)</span></p>
+          <p style="font-size: 0.92rem; margin: 0"><a href="mailto:contact@secondopinionid.in">contact@secondopinionid.in</a></p>
+          <div class="socials" aria-label="Social placeholders">
+            <a href="#" aria-label="LinkedIn (placeholder)">LI</a>
+            <a href="#" aria-label="YouTube (placeholder)">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container currency-footer-wrap">
+          <p class="currency-discrete">
+            <label class="currency-discrete-label">
+              <span class="currency-discrete-title">Fee symbols</span>
+              <select class="js-currency-select currency-select-mini" autocomplete="off" title="Optional: how currency symbols appear on this website. Your written quote and invoice state the actual billing currency.">
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="AED">AED</option>
+                <option value="SGD">SGD</option>
+              </select>
+            </label>
+          </p>
+        </div>
+        <div class="container footer-bottom-inner">
+          <div class="footer-legal">
+            © 2026 SecondOpinion ID · <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> ·
+            <a href="data-protection-notice.html">Data Protection Notice</a> · International service
+          </div>
+        </div>
+        <p class="footer-disclaimer">
+          SecondOpinion ID does not replace your treating physician. Expert second opinions are provided for advisory purposes only. For emergencies, contact your <strong>local emergency number</strong> immediately.
+        </p>
+      </div>
+    </footer>
+
+    <a class="fab-cta" href="request-consultation.html">Request free screening</a>
+    <script src="js/validation.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/currency.js"></script>
+    <script src="js/geo-pricing.js"></script>
+    <script src="js/location-cascade.js"></script>
+    <script src="js/pricing-preview.js"></script>
+    <script src="js/request-form.js"></script>
+  </body>
+</html>
